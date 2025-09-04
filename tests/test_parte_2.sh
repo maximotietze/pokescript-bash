@@ -15,6 +15,6 @@ if grep -iq metagross resultado_test_2.txt \
     && grep -iq "metal liviano" resultado_test_2.txt; then
     echo "Genial! Funciona la parte 2."
 else
-    echo "Ups! Algo no funciona en la parte 2: no muestra la información necesaria de los pokemons correctos en las unidades correctas."
+    echo "Ups! Algo no funciona en la parte 2: no muestra la información necesaria de metagross o no la muestra en las unidades correctas."
     exit 1;
 fi
