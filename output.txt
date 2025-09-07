@@ -1,0 +1,656 @@
+----------
+Pokemon: pidgeot
+Altura: 150 centimetros
+Peso: 39 kilos
+Habilidades:
+* Vista Lince
+* Tumbos
+* Sacapecho
+----------
+----------
+Pokemon: raticate
+Altura: 70 centimetros
+Peso: 18 kilos
+Habilidades:
+* Fuga
+* Agallas
+* Entusiasmo
+----------
+----------
+Pokemon: fearow
+Altura: 120 centimetros
+Peso: 38 kilos
+Habilidades:
+* Vista Lince
+* Francotirador
+----------
+----------
+Pokemon: wigglytuff
+Altura: 100 centimetros
+Peso: 12 kilos
+Habilidades:
+* Gran Encanto
+* Tenacidad
+* Cacheo
+----------
+----------
+Pokemon: persian
+Altura: 100 centimetros
+Peso: 32 kilos
+Habilidades:
+* Flexibilidad
+* Experto
+* Nerviosismo
+----------
+----------
+Pokemon: dodrio
+Altura: 180 centimetros
+Peso: 85 kilos
+Habilidades:
+* Fuga
+* Madrugar
+* Tumbos
+----------
+----------
+Pokemon: lickitung
+Altura: 120 centimetros
+Peso: 65 kilos
+Habilidades:
+* Ritmo Propio
+* Despiste
+* Aclimatación
+----------
+----------
+Pokemon: chansey
+Altura: 110 centimetros
+Peso: 34 kilos
+Habilidades:
+* Cura Natural
+* Dicha
+* Alma Cura
+----------
+----------
+Pokemon: kangaskhan
+Altura: 220 centimetros
+Peso: 80 kilos
+Habilidades:
+* Madrugar
+* Intrépido
+* Foco Interno
+----------
+----------
+Pokemon: tauros
+Altura: 140 centimetros
+Peso: 88 kilos
+Habilidades:
+* Intimidación
+* Irascible
+* Potencia Bruta
+----------
+----------
+Pokemon: porygon
+Altura: 80 centimetros
+Peso: 36 kilos
+Habilidades:
+* Rastro
+* Descarga
+* Cálculo Final
+----------
+----------
+Pokemon: snorlax
+Altura: 210 centimetros
+Peso: 460 kilos
+Habilidades:
+* Inmunidad
+* Sebo
+* Gula
+----------
+----------
+Pokemon: furret
+Altura: 180 centimetros
+Peso: 32 kilos
+Habilidades:
+* Fuga
+* Vista Lince
+* Cacheo
+----------
+----------
+Pokemon: noctowl
+Altura: 160 centimetros
+Peso: 40 kilos
+Habilidades:
+* Insomnio
+* Vista Lince
+* Cromolente
+----------
+----------
+Pokemon: girafarig
+Altura: 150 centimetros
+Peso: 41 kilos
+Habilidades:
+* Foco Interno
+* Madrugar
+* Herbívoro
+----------
+----------
+Pokemon: dunsparce
+Altura: 150 centimetros
+Peso: 14 kilos
+Habilidades:
+* Dicha
+* Fuga
+* Cobardía
+----------
+----------
+Pokemon: ursaring
+Altura: 180 centimetros
+Peso: 125 kilos
+Habilidades:
+* Agallas
+* Pies Rápidos
+* Nerviosismo
+----------
+----------
+Pokemon: porygon2
+Altura: 60 centimetros
+Peso: 32 kilos
+Habilidades:
+* Rastro
+* Descarga
+* Cálculo Final
+----------
+----------
+Pokemon: stantler
+Altura: 140 centimetros
+Peso: 71 kilos
+Habilidades:
+* Intimidación
+* Cacheo
+* Herbívoro
+----------
+----------
+Pokemon: miltank
+Altura: 120 centimetros
+Peso: 75 kilos
+Habilidades:
+* Sebo
+* Intrépido
+* Herbívoro
+----------
+----------
+Pokemon: blissey
+Altura: 150 centimetros
+Peso: 46 kilos
+Habilidades:
+* Cura Natural
+* Dicha
+* Alma Cura
+----------
+----------
+Pokemon: linoone
+Altura: 50 centimetros
+Peso: 32 kilos
+Habilidades:
+* Recogida
+* Gula
+* Pies Rápidos
+----------
+----------
+Pokemon: swellow
+Altura: 70 centimetros
+Peso: 19 kilos
+Habilidades:
+* Agallas
+* Intrépido
+----------
+----------
+Pokemon: vigoroth
+Altura: 140 centimetros
+Peso: 46 kilos
+Habilidades:
+* Espíritu Vital
+----------
+----------
+Pokemon: slaking
+Altura: 200 centimetros
+Peso: 130 kilos
+Habilidades:
+* Ausente
+----------
+----------
+Pokemon: exploud
+Altura: 150 centimetros
+Peso: 84 kilos
+Habilidades:
+* Insonorizar
+* Intrépido
+----------
+----------
+Pokemon: delcatty
+Altura: 110 centimetros
+Peso: 32 kilos
+Habilidades:
+* Gran Encanto
+* Normalidad
+* Piel Milagro
+----------
+----------
+Pokemon: zangoose
+Altura: 130 centimetros
+Peso: 40 kilos
+Habilidades:
+* Inmunidad
+* Ímpetu Tóxico
+----------
+----------
+Pokemon: castform
+Altura: 30 centimetros
+Peso: 0 kilos
+Habilidades:
+* Predicción
+----------
+----------
+Pokemon: kecleon
+Altura: 100 centimetros
+Peso: 22 kilos
+Habilidades:
+* Cambio Color
+* Mutatipo
+----------
+----------
+Pokemon: staraptor
+Altura: 120 centimetros
+Peso: 24 kilos
+Habilidades:
+* Intimidación
+* Audaz
+----------
+----------
+Pokemon: bibarel
+Altura: 100 centimetros
+Peso: 31 kilos
+Habilidades:
+* Simple
+* Ignorante
+* Veleta
+----------
+----------
+Pokemon: ambipom
+Altura: 120 centimetros
+Peso: 20 kilos
+Habilidades:
+* Experto
+* Recogida
+* Encadenado
+----------
+----------
+Pokemon: lopunny
+Altura: 120 centimetros
+Peso: 33 kilos
+Habilidades:
+* Gran Encanto
+* Zoquete
+* Flexibilidad
+----------
+----------
+Pokemon: purugly
+Altura: 100 centimetros
+Peso: 43 kilos
+Habilidades:
+* Sebo
+* Ritmo Propio
+* Competitivo
+----------
+----------
+Pokemon: chatot
+Altura: 50 centimetros
+Peso: 1 kilos
+Habilidades:
+* Vista Lince
+* Tumbos
+* Sacapecho
+----------
+----------
+Pokemon: munchlax
+Altura: 60 centimetros
+Peso: 105 kilos
+Habilidades:
+* Recogida
+* Sebo
+* Gula
+----------
+----------
+Pokemon: lickilicky
+Altura: 170 centimetros
+Peso: 140 kilos
+Habilidades:
+* Ritmo Propio
+* Despiste
+* Aclimatación
+----------
+----------
+Pokemon: porygon-z
+Altura: 90 centimetros
+Peso: 34 kilos
+Habilidades:
+* Adaptable
+* Descarga
+* Cálculo Final
+----------
+----------
+Pokemon: regigigas
+Altura: 370 centimetros
+Peso: 420 kilos
+Habilidades:
+* Inicio Lento
+----------
+----------
+Pokemon: arceus
+Altura: 320 centimetros
+Peso: 320 kilos
+Habilidades:
+* Multitipo
+----------
+----------
+Pokemon: watchog
+Altura: 110 centimetros
+Peso: 27 kilos
+Habilidades:
+* Iluminación
+* Vista Lince
+* Cálculo Final
+----------
+----------
+Pokemon: stoutland
+Altura: 120 centimetros
+Peso: 61 kilos
+Habilidades:
+* Intimidación
+* Ímpetu Arena
+* Intrépido
+----------
+----------
+Pokemon: unfezant
+Altura: 120 centimetros
+Peso: 29 kilos
+Habilidades:
+* Sacapecho
+* Afortunado
+* Rivalidad
+----------
+----------
+Pokemon: audino
+Altura: 110 centimetros
+Peso: 31 kilos
+Habilidades:
+* Alma Cura
+* Regeneración
+* Zoquete
+----------
+----------
+Pokemon: cinccino
+Altura: 50 centimetros
+Peso: 7 kilos
+Habilidades:
+* Gran Encanto
+* Experto
+* Encadenado
+----------
+----------
+Pokemon: sawsbuck
+Altura: 190 centimetros
+Peso: 92 kilos
+Habilidades:
+* Clorofila
+* Herbívoro
+* Dicha
+----------
+----------
+Pokemon: bouffalant
+Altura: 160 centimetros
+Peso: 94 kilos
+Habilidades:
+* Audaz
+* Herbívoro
+* Insonorizar
+----------
+----------
+Pokemon: braviary
+Altura: 150 centimetros
+Peso: 41 kilos
+Habilidades:
+* Vista Lince
+* Potencia Bruta
+* Competitivo
+----------
+----------
+Pokemon: meloetta-aria
+Altura: 60 centimetros
+Peso: 6 kilos
+Habilidades:
+* Dicha
+----------
+----------
+Pokemon: diggersby
+Altura: 100 centimetros
+Peso: 42 kilos
+Habilidades:
+* Recogida
+* Carrillo
+* Potencia
+----------
+----------
+Pokemon: pyroar
+Altura: 150 centimetros
+Peso: 81 kilos
+Habilidades:
+* Rivalidad
+* Nerviosismo
+* Autoestima
+----------
+----------
+Pokemon: furfrou
+Altura: 120 centimetros
+Peso: 28 kilos
+Habilidades:
+* Pelaje Recio
+----------
+----------
+Pokemon: heliolisk
+Altura: 100 centimetros
+Peso: 21 kilos
+Habilidades:
+* Piel Seca
+* Velo Arena
+* Poder Solar
+----------
+----------
+Pokemon: toucannon
+Altura: 110 centimetros
+Peso: 26 kilos
+Habilidades:
+* Vista Lince
+* Encadenado
+* Potencia Bruta
+----------
+----------
+Pokemon: gumshoos
+Altura: 70 centimetros
+Peso: 14 kilos
+Habilidades:
+* Vigilante
+* Mandíbula Fuerte
+* Adaptable
+----------
+----------
+Pokemon: bewear
+Altura: 210 centimetros
+Peso: 135 kilos
+Habilidades:
+* Peluche
+* Zoquete
+* Nerviosismo
+----------
+----------
+Pokemon: oranguru
+Altura: 150 centimetros
+Peso: 76 kilos
+Habilidades:
+* Foco Interno
+* Telepatía
+* Simbiosis
+----------
+----------
+Pokemon: type-null
+Altura: 190 centimetros
+Peso: 120 kilos
+Habilidades:
+* Armadura Batalla
+----------
+----------
+Pokemon: silvally
+Altura: 230 centimetros
+Peso: 100 kilos
+Habilidades:
+* Sistema Alfa
+----------
+----------
+Pokemon: komala
+Altura: 40 centimetros
+Peso: 19 kilos
+Habilidades:
+* Letargo Perenne
+----------
+----------
+Pokemon: drampa
+Altura: 300 centimetros
+Peso: 185 kilos
+Habilidades:
+* Cólera
+* Herbívoro
+* Aclimatación
+----------
+----------
+Pokemon: greedent
+Altura: 60 centimetros
+Peso: 6 kilos
+Habilidades:
+* Carrillo
+* Gula
+----------
+----------
+Pokemon: dubwool
+Altura: 130 centimetros
+Peso: 43 kilos
+Habilidades:
+* Peluche
+* Impasible
+* Antibalas
+----------
+----------
+Pokemon: obstagoon
+Altura: 160 centimetros
+Peso: 46 kilos
+Habilidades:
+* Audaz
+* Agallas
+* Competitivo
+----------
+----------
+Pokemon: indeedee-male
+Altura: 90 centimetros
+Peso: 28 kilos
+Habilidades:
+* Foco Interno
+* Sincronía
+* Psicogénesis
+----------
+----------
+Pokemon: meloetta-pirouette
+Altura: 60 centimetros
+Peso: 6 kilos
+Habilidades:
+* Dicha
+----------
+----------
+Pokemon: kangaskhan-mega
+Altura: 220 centimetros
+Peso: 100 kilos
+Habilidades:
+* Amor Filial
+----------
+----------
+Pokemon: audino-mega
+Altura: 150 centimetros
+Peso: 32 kilos
+Habilidades:
+* Alma Cura
+----------
+----------
+Pokemon: pidgeot-mega
+Altura: 220 centimetros
+Peso: 50 kilos
+Habilidades:
+* Indefenso
+----------
+----------
+Pokemon: lopunny-mega
+Altura: 130 centimetros
+Peso: 28 kilos
+Habilidades:
+* Intrépido
+----------
+----------
+Pokemon: raticate-alola
+Altura: 70 centimetros
+Peso: 25 kilos
+Habilidades:
+* Gula
+* Entusiasmo
+* Sebo
+----------
+----------
+Pokemon: raticate-totem-alola
+Altura: 140 centimetros
+Peso: 105 kilos
+Habilidades:
+* Gula
+* Entusiasmo
+* Sebo
+----------
+----------
+Pokemon: gumshoos-totem
+Altura: 140 centimetros
+Peso: 60 kilos
+Habilidades:
+* Vigilante
+* Mandíbula Fuerte
+* Adaptable
+----------
+----------
+Pokemon: eevee-starter
+Altura: 30 centimetros
+Peso: 6 kilos
+Habilidades:
+* Fuga
+* Adaptable
+* Anticipación
+----------
+----------
+Pokemon: linoone-galar
+Altura: 50 centimetros
+Peso: 32 kilos
+Habilidades:
+* Recogida
+* Gula
+* Pies Rápidos
+----------
+----------
+Pokemon: indeedee-female
+Altura: 90 centimetros
+Peso: 28 kilos
+Habilidades:
+* Ritmo Propio
+* Sincronía
+* Psicogénesis
+----------
