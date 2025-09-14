@@ -1,25 +1,41 @@
 #!/usr/bin/env bash
-parte_1() {
-    # si el directorio ya existe simplemente me busco como llegar allí
-    ruteo_carpeta=$(find . -type d -name "$2")
-    if  [ -z "$ruteo_carpeta" ];then
-    # si no existe el directorio, lo creo, luego añado el archivo y finalmente me guardo el route hacia el directorio
-        mkdir $2
-        touch "$2/resultado.txt"
-        ruteo_carpeta=$(find . -type d -name "$2")
+
+checkear_parametros_recibidos(){
+    if [ "$#" -ne 2 ]; then
+        echo "no se pasaron 2 parametros"
+        exit 1
+    fi
+}
+
+buscar_directorio(){
+    # me guardo el nombre del directorio y me busco como llegara allí.
+    # Si la ruta esta vacia (-z $ruta) entonces creo el directorio, el archivo resultado.txt y me guardo como llegar al dir.
+     directorio="$1"
+     ruteo_directorio=$(find . -type d -name "$directorio")
+    if [ -z "$ruteo_directorio" ]; then
+        mkdir "$directorio"
+        touch "$directorio/resultado.txt"
+        ruteo_directorio=$(find . -type d -name "$directorio")
     else
-    # si el directorio existe, simplemente lo limpio
-        true > "$ruteo_carpeta/resultado.txt"
-    fi 
-    tipo_id_pokemon=$((( $1 % 18 ) + 1 ))
-    minimo_estadistica_pokemon=$((( $1 % 100 ) + 350 ))
+        true > "$ruteo_directorio/resultado.txt"
+    fi
+
+    echo "$ruteo_directorio"
+}
+ruteos_archivos_pokemon(){
     # Como el enunciado me dice que los archivos csv pueden estar distribuidos en distintas carpetas, me busco como llegar a cada uno de ellos
     ruteo_archivo_pokemon_types=$(find . -type f -name "pokemon_types.csv")
     ruteo_archivo_pokemon=$(find . -type f -name "pokemon.csv")
     ruteo_archivo_pokemon_stats=$(find . -type f -name "pokemon_stats.csv")
+}
+
+filtra_pokemones_validos() {
+    tipo_id_pokemon=$((( $1 % 18 ) + 1 ))
+    minimo_estadistica_pokemon=$((( $1 % 100 ) + 350 ))
     valores_pokemones=$(grep -E "[0-9]{1,5}+,$tipo_id_pokemon,[0-9]" "$ruteo_archivo_pokemon_types" |  cut -d ',' -f 1)
     for id_pokemon in $valores_pokemones
         do
+            # Me guardo las estadisticas de los pokemones
             nombre_pokemon=$(grep -E "^\b$id_pokemon\b+,[a-zA-Z]" "$ruteo_archivo_pokemon" | cut -d "," -f 2)
             stats_byId=$(grep -E "^\b$id_pokemon\b+,[0-9]" "$ruteo_archivo_pokemon_stats" | cut -d "," -f 3 )
             suma_total=0
@@ -32,4 +48,7 @@ parte_1() {
             fi
         done
 }
-parte_1 $1 "$2"
+checkear_parametros_recibidos "$@"
+ruteo_carpeta=$(buscar_directorio "$2")
+ruteos_archivos_pokemon
+filtra_pokemones_validos $1
